@@ -15,7 +15,7 @@ I'm a PhD scholar at UPES, Dehradun, working on electrochemical nano-biosensors 
 
 | Project | What it does |
 |---|---|
-| **[Spikalyzer](https://spikalyzer.vercel.app)** · [code](https://github.com/Mriinaaal/spikalyzer) | Will your microneedle patch print? Checks P ≥ 2R + δ, shows the patch in 3D and exports STL. |
+| **Spikalyzer** 🔒 | Will your microneedle patch print? Checks P ≥ 2R + δ, shows the patch in 3D and exports STL. |
 | **cleoPLOTRA** 🔒 | Merges paired X–Y Excel files into one Origin-ready workbook and plots it straight into OriginPro. |
 | **HENB Portal** 🔒 | Chapter submission portal for the *Handbook of Electrochemical Nano-Biosensors* (Springer Nature). |
 | **Lab logbook bot** 🔒 | Files the Sensor Fabrication Lab's daily instrument logbooks from GitHub Actions. No browser, no login. |
